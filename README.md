@@ -49,7 +49,3 @@ actual vs predicted vehicle count
 -   Intelligent Transportation Systems (ITS)
 -   Automotive sensor fusion
 -   Smart city analytics
-
-## 📄 Author
-
-Project generated with assistance from ChatGPT.
